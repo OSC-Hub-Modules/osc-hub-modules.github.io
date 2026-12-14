@@ -6,7 +6,11 @@ const help = controls.querySelector('p');
 const standalone = matchMedia('(display-mode: standalone)');
 let installPrompt;
 
-document.querySelector('.header').append(controls);
+const title = document.querySelector('.header h1');
+const titleRow = document.createElement('div');
+titleRow.className = 'home-title-row';
+title.replaceWith(titleRow);
+titleRow.append(title, controls);
 controls.hidden = standalone.matches || navigator.standalone === true;
 
 window.addEventListener('beforeinstallprompt', event => {

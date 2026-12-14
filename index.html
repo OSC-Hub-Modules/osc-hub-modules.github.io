@@ -9,9 +9,17 @@
   <link rel="manifest" href="/app.webmanifest">
   <link rel="icon" type="image/svg+xml" href="/catalog/panel/favicon.svg">
   <style>
-    .pwa-install { margin-top: 0.75rem; }
+    .home-title-row {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 0.5rem 1rem;
+    }
+    .home-title-row h1 { margin: 0; }
+    .pwa-install { margin-inline-start: auto; text-align: end; }
     .pwa-install button { font: inherit; cursor: pointer; }
-    .pwa-install p { margin: 0.5rem 0 0; color: #aab2c0; }
+    .pwa-install p { max-width: 24rem; margin: 0.5rem 0 0; color: #aab2c0; }
   </style>
   <script type="module" src="/install.js"></script>
 </head>
